@@ -8,9 +8,9 @@ Livro de receitas feito com **Angular 22** e **Signals**. Explora receitas da [T
 
 ![Tela inicial](docs/screenshot.png)
 
-| Detalhe da receita com escala de porções | Nova receita (FormArray) |
-| --- | --- |
-| ![Detalhe](docs/detalhe.png) | ![Formulário](docs/form.png) |
+| Detalhe da receita com escala de porções |
+| --- |
+| ![Detalhe](docs/detalhe.png) |
 
 | Lista de compras | Favoritos | Mobile |
 | --- | --- | --- |
