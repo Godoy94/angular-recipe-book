@@ -12,9 +12,9 @@ Livro de receitas feito com **Angular 22** e **Signals**. Explora receitas da [T
 | --- | --- |
 | ![Detalhe](docs/detalhe.png) | ![Formulário](docs/form.png) |
 
-| Lista de compras | Mobile |
-| --- | --- |
-| ![Lista de compras](docs/compras.png) | ![Mobile](docs/mobile.png) |
+| Lista de compras | Favoritos | Mobile |
+| --- | --- | --- |
+| ![Lista de compras](docs/compras.png) | ![Favoritos](docs/favoritos.png) | ![Mobile](docs/mobile.png) |
 
 ## Funcionalidades
 
